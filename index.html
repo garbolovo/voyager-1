@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#090d12">
+  <meta name="description" content="Voyager 1: путешествие от Земли к межзвёздному пространству. Исследуйте историю миссии и расстояния по данным NASA.">
+  <title>Voyager 1 — Дальше, чем когда-либо</title>
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="style.css">
+  <script src="app.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#journey">Перейти к путешествию</a>
+  <header class="header wrap">
+    <a class="brand" href="#home" aria-label="Voyager 1 — начало"><span class="brand-symbol" aria-hidden="true">↗</span> VOYAGER<span class="brand-no">01</span></a>
+    <nav aria-label="Основная навигация"><a href="#journey">Путешествие</a><a href="#signal">На связи</a><a href="#record">Послание</a></nav>
+    <a class="nasa-link" href="https://science.nasa.gov/mission/voyager/voyager-1/" target="_blank" rel="noopener noreferrer">NASA / МИССИЯ ↗</a>
+  </header>
+  <main>
+    <section class="hero wrap" id="home" aria-labelledby="hero-title">
+      <div class="hero-copy">
+        <p class="eyebrow"><span class="status-dot"></span> ПОСЛАННИК ЧЕЛОВЕЧЕСТВА · С 1977 ГОДА</p>
+        <h1 id="hero-title">Дальше,<br>чем <em>когда-либо.</em></h1>
+        <p class="hero-desc">Один аппарат. Миллиарды километров.<br>История Voyager 1 — нашего самого далёкого<br class="desktop-break"> путешественника среди звёзд.</p>
+        <a class="button" href="#journey">Начать путешествие <span aria-hidden="true">↗</span></a>
+        <div class="hero-note"><span class="tiny-cross" aria-hidden="true">+</span> С Земли — в межзвёздное пространство</div>
+      </div>
+      <div class="hero-art">
+        <div class="orbital-ring ring-one"></div><div class="orbital-ring ring-two"></div>
+        <div class="art-coordinate mono">VOYAGER 1<br><span>INTERSTELLAR EXPLORER</span></div>
+        <img class="spacecraft" src="assets/voyager.svg" width="720" height="600" alt="Авторская схематическая иллюстрация Voyager: антенна, корпус и длинные штанги приборов">
+        <div class="art-label mono"><span></span> ЗА ПРЕДЕЛАМИ ГЕЛИОСФЕРЫ <small>С 25 АВГУСТА 2012</small></div>
+        <span class="art-scale mono">ИЛЛЮСТРАЦИЯ · НЕ В МАСШТАБЕ</span>
+      </div>
+      <div class="hero-bottom mono"><span>01 — МИССИЯ БЕЗ ГРАНИЦ</span><a href="#journey">ЛИСТАЙТЕ, ЧТОБЫ ИССЛЕДОВАТЬ ↓</a></div>
+    </section>
+    <section class="stats wrap" aria-label="Миссия в цифрах">
+      <div><p class="stat-label">В ПУТИ С 5 СЕНТЯБРЯ 1977</p><p class="stat-value" id="mission-age">49 <span>лет</span></p><p class="stat-sub" id="mission-days">Счётчик времени со старта</p></div>
+      <div><p class="stat-label">СКОРОСТЬ ОТНОСИТЕЛЬНО СОЛНЦА</p><p class="stat-value">≈17 <span>км/с</span></p><p class="stat-sub">По справке NASA · 21.08.2024</p></div>
+      <div><p class="stat-label">ИСТОРИЧЕСКАЯ ВЕХА</p><p class="stat-value">2012 <span>год</span></p><p class="stat-sub">Первый аппарат в межзвёздной среде</p></div>
+      <div><p class="stat-label">НА БОРТУ</p><p class="stat-value">55 <span>языков</span></p><p class="stat-sub">Приветствия на Золотой пластинке</p></div>
+    </section>
+    <section class="section wrap" id="journey" aria-labelledby="journey-title">
+      <div class="section-heading"><div><p class="eyebrow">01 / ПУТЕШЕСТВИЕ</p><h2 id="journey-title">Точка старта — Земля.<br><span>Дальше — неизвестность.</span></h2></div><p class="section-intro">Выберите точку маршрута.<br>Каждая — новая глава в истории открытий.</p></div>
+      <div class="journey-board">
+        <div class="route" role="group" aria-label="Этапы миссии">
+          <div class="route-track" aria-hidden="true"></div>
+          <button class="route-stop active" data-stage="0" aria-pressed="true"><span class="planet earth"></span><span class="route-year">1977</span><span class="route-name">Земля</span></button>
+          <button class="route-stop" data-stage="1" aria-pressed="false"><span class="planet jupiter"></span><span class="route-year">1979</span><span class="route-name">Юпитер</span></button>
+          <button class="route-stop" data-stage="2" aria-pressed="false"><span class="planet saturn"></span><span class="route-year">1980</span><span class="route-name">Сатурн</span></button>
+          <button class="route-stop" data-stage="3" aria-pressed="false"><span class="planet dot-earth"></span><span class="route-year">1990</span><span class="route-name">Взгляд домой</span></button>
+          <button class="route-stop" data-stage="4" aria-pressed="false"><span class="planet interstellar">✧</span><span class="route-year">2012</span><span class="route-name">Межзвёздная среда</span></button>
+        </div>
+        <div class="stage-detail" aria-live="polite" aria-atomic="true"><div class="stage-index mono" id="stage-index">01 / 05</div><div><p class="eyebrow" id="stage-date">5 СЕНТЯБРЯ 1977</p><h3 id="stage-title">Путешествие начинается</h3><p id="stage-description">Voyager 1 стартует с мыса Канаверал на ракете Titan IIIE-Centaur. Впереди — встречи с Юпитером и Сатурном.</p><a id="stage-source" class="text-link" href="https://science.nasa.gov/mission/voyager/voyager-1/" target="_blank" rel="noopener noreferrer">Подробнее в NASA ↗</a></div><button class="next-stage" id="next-stage" aria-label="Следующий этап">→</button></div>
+        <p class="board-caption mono">СХЕМА МАРШРУТА · РАССТОЯНИЯ И ПОЛОЖЕНИЯ УСЛОВНЫЕ</p>
+      </div>
+    </section>
+    <section class="section wrap signal-section" id="signal" aria-labelledby="signal-title">
+      <div class="signal-copy"><p class="eyebrow">02 / НА СВЯЗИ</p><h2 id="signal-title">Даже свету<br>нужно <em>время.</em></h2><p>Радиосигналы движутся со скоростью света. Измените расстояние и узнайте, сколько пришлось бы ждать ответа из глубокого космоса.</p><p class="quiet">Это учебный расчёт для выбранного расстояния от Земли, а не текущая телеметрия Voyager 1.</p><a class="text-link" href="https://science.nasa.gov/mission/voyager/where-are-voyager-1-and-voyager-2-now/" target="_blank" rel="noopener noreferrer">Текущее положение в NASA ↗</a></div>
+      <div class="signal-panel"><div class="panel-top mono"><span>КАЛЬКУЛЯТОР СИГНАЛА</span><span class="orange">● СИМУЛЯЦИЯ</span></div><div class="signal-visual" aria-hidden="true"><span class="signal-earth">⊕</span><div class="signal-line"><span class="signal-pulse"></span></div><span class="signal-probe">✧</span></div><div class="distance-heading"><label for="distance">Расстояние от Земли</label><output id="distance-value" for="distance">165 а.е.</output></div><input id="distance" type="range" min="1" max="250" value="165" step="1" aria-describedby="au-note"><div class="range-labels mono"><span>1 А.Е.</span><span>250 А.Е.</span></div><div class="signal-results"><div><span>Сигнал в одну сторону</span><strong id="one-way">22 ч 52 мин</strong></div><div><span>Ответ туда и обратно</span><strong id="round-trip">45 ч 45 мин</strong></div></div><p id="au-note" class="quiet">1 а.е. = 149 597 870,7 км · c = 299 792,458 км/с.<br>Без учёта движения аппарата и обработки команды.</p></div>
+    </section>
+    <section class="section wrap" id="record" aria-labelledby="record-title"><div class="record-card"><div class="record-art" aria-hidden="true"><div class="gold-record"><div class="record-center"><span>✧</span><small>THE SOUNDS<br>OF EARTH</small></div></div><span class="record-caption mono">ЗОЛОТАЯ ПЛАСТИНКА / 1977</span></div><div class="record-copy"><p class="eyebrow">03 / ПОСЛАНИЕ В БУДУЩЕЕ</p><h2 id="record-title">Маленькая пластинка.<br><em>Целый мир.</em></h2><p>На борту — медная пластинка с золотым покрытием. Капсула времени со звуками, изображениями и приветствиями с Земли.</p><div class="record-tabs" role="tablist" aria-label="Содержимое пластинки"><button role="tab" id="tab-hello" aria-selected="true" aria-controls="record-content" tabindex="0" data-record="hello">Приветствия</button><button role="tab" id="tab-world" aria-selected="false" aria-controls="record-content" tabindex="-1" data-record="world">Звуки Земли</button><button role="tab" id="tab-map" aria-selected="false" aria-controls="record-content" tabindex="-1" data-record="map">Инструкция</button></div><p class="record-content" id="record-content" role="tabpanel" aria-labelledby="tab-hello" tabindex="0">Приветствия на 55 языках — попытка рассказать о нас тому, кто однажды найдёт аппарат.</p><a class="text-link" href="https://science.nasa.gov/mission/voyager/voyager-golden-record-overview/" target="_blank" rel="noopener noreferrer">Исследовать Золотую пластинку в NASA ↗</a></div></div></section>
+    <section class="wrap sources" id="sources"><p class="eyebrow">ПРОВЕРЕНО ПО ПЕРВОИСТОЧНИКАМ</p><div class="source-grid"><a href="https://science.nasa.gov/mission/voyager/voyager-1/" target="_blank" rel="noopener noreferrer"><span>01</span> Voyager 1 / NASA Science ↗</a><a href="https://science.nasa.gov/mission/voyager/voyager-1s-pale-blue-dot/" target="_blank" rel="noopener noreferrer"><span>02</span> Pale Blue Dot / NASA ↗</a><a href="https://science.nasa.gov/mission/voyager/voyager-golden-record-overview/" target="_blank" rel="noopener noreferrer"><span>03</span> Golden Record / NASA ↗</a></div><p class="quiet">Факты проверены 30 декабря 2026 года. Счётчик времени вычисляется по часам устройства. Иллюстрации авторские и схематические. Независимый образовательный проект, не официальный сайт NASA.</p></section>
+  </main>
+  <footer class="footer wrap"><a class="brand" href="#home">↗ VOYAGER<span class="brand-no">01</span></a><span>Любопытство не знает границ.</span><a href="https://github.com/garbolovo/voyager-1" target="_blank" rel="noopener noreferrer">Исходный код ↗</a></footer>
+</body>
+</html>
